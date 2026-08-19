@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12212e">
+<title>Judy 處長訪談筆記 — 未來業務發展計畫</title>
+<style>
+  :root{
+    --ink:#12212e;
+    --ink-2:#3d5265;
+    --ink-3:#6b7f91;
+    --line:#e2e8ee;
+    --bg:#f6f8fa;
+    --card:#ffffff;
+    --accent:#0f6b53;
+    --accent-soft:#e6f2ee;
+    --gold:#b07d2b;
+    --gold-soft:#fbf3e4;
+    --blue:#1d4e79;
+    --blue-soft:#e8f0f7;
+    --surface-muted:#f1f5f8;
+    --blue-line:#d3e2ef;
+    --gold-line:#f0e0c2;
+    --quote-ink:#0d4a3a;
+    --gold-ink:#7a5518;
+    --deep:#12212e;
+    --on-deep:#e8eef3;
+    --shadow:0 14px 36px rgba(18,33,46,.08);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Helvetica Neue",Arial,sans-serif;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 80px;}
+
+  /* ---------- header ---------- */
+  header{
+    background:linear-gradient(135deg,#12212e 0%,#1d4e79 55%,#0f6b53 100%);
+    color:#fff;
+    padding:56px 20px 44px;
+    margin-bottom:34px;
+  }
+  header .inner{max-width:880px;margin:0 auto;}
+  .kicker{
+    font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+    opacity:.75;margin-bottom:14px;
+  }
+  header h1{
+    margin:0 0 10px;font-size:34px;line-height:1.3;font-weight:700;letter-spacing:.01em;
+  }
+  header .sub{font-size:16px;opacity:.85;margin:0 0 22px;font-weight:300;}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    background:rgba(255,255,255,.14);
+    border:1px solid rgba(255,255,255,.22);
+    border-radius:999px;padding:5px 14px;font-size:13px;
+  }
+
+  /* ---------- generic ---------- */
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:26px 28px;margin-bottom:22px;
+    box-shadow:0 1px 2px rgba(18,33,46,.04);
+  }
+  h2{
+    font-size:21px;margin:0 0 4px;font-weight:700;color:var(--ink);
+    display:flex;align-items:center;gap:11px;
+  }
+  h2 .num{
+    flex:none;width:30px;height:30px;border-radius:8px;
+    background:var(--accent);color:#fff;font-size:14px;
+    display:flex;align-items:center;justify-content:center;font-weight:700;
+  }
+  h3{font-size:16px;margin:24px 0 8px;color:var(--blue);font-weight:700;}
+  h3:first-of-type{margin-top:14px;}
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:22px;}
+  li{margin-bottom:7px;}
+  .lead{color:var(--ink-2);font-size:15px;margin:6px 0 18px;padding-left:41px;}
+  @media (max-width:600px){.lead{padding-left:0;}}
+
+  /* ---------- quote ---------- */
+  blockquote{
+    margin:14px 0;padding:14px 18px;
+    background:var(--accent-soft);
+    border-left:3px solid var(--accent);
+    border-radius:0 8px 8px 0;
+    font-size:15px;color:#0d4a3a;
+  }
+  blockquote p{margin:0;}
+  blockquote cite{display:block;margin-top:6px;font-size:12.5px;color:var(--ink-3);font-style:normal;}
+
+  /* ---------- summary box ---------- */
+  .tldr{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);
+    border-radius:0 14px 14px 0;padding:24px 28px;margin-bottom:26px;
+  }
+  .tldr h2{font-size:18px;margin-bottom:12px;}
+  .tldr ol{margin:0;padding-left:20px;}
+  .tldr li{margin-bottom:9px;font-size:15px;}
+  .tldr li b{color:var(--blue);}
+
+  /* ---------- pillar grid ---------- */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 4px;}
+  @media (max-width:700px){.pillars{grid-template-columns:1fr;}}
+  .pillar{
+    background:var(--blue-soft);border:1px solid #d3e2ef;border-radius:12px;padding:16px 18px;
+  }
+  .pillar .p-n{font-size:11px;letter-spacing:.16em;color:var(--blue);font-weight:700;margin-bottom:5px;}
+  .pillar .p-t{font-size:16px;font-weight:700;margin-bottom:5px;}
+  .pillar .p-d{font-size:13.5px;color:var(--ink-2);line-height:1.65;}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0;}
+  @media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr);}}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 12px;text-align:center;}
+  .stat .v{font-size:22px;font-weight:700;color:var(--accent);line-height:1.25;}
+  .stat .l{font-size:12.5px;color:var(--ink-3);margin-top:3px;}
+
+  /* ---------- pain points ---------- */
+  .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0;}
+  @media (max-width:700px){.pains{grid-template-columns:1fr;}}
+  .pain{background:var(--gold-soft);border:1px solid #f0e0c2;border-radius:12px;padding:14px 16px;}
+  .pain .t{font-weight:700;font-size:15px;color:#7a5518;margin-bottom:3px;}
+  .pain .d{font-size:13.5px;color:var(--ink-2);}
+
+  /* ---------- table ---------- */
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;}
+  th,td{border:1px solid var(--line);padding:10px 13px;text-align:left;vertical-align:top;}
+  th{background:#f1f5f8;font-weight:700;color:var(--blue);}
+
+  /* ---------- action ---------- */
+  .actions{background:#12212e;color:#e8eef3;border-radius:14px;padding:26px 28px;}
+  .actions h2{color:#fff;}
+  .actions h2 .num{background:var(--gold);}
+  .actions ul{list-style:none;padding:0;margin:14px 0 0;}
+  .actions li{
+    padding:9px 0 9px 30px;position:relative;border-bottom:1px solid rgba(255,255,255,.09);
+    font-size:15px;
+  }
+  .actions li:last-child{border-bottom:none;}
+  .actions li::before{
+    content:"";position:absolute;left:4px;top:17px;width:8px;height:8px;
+    border-radius:2px;background:var(--gold);
+  }
+
+  /* ---------- footer ---------- */
+  footer{
+    text-align:center;color:var(--ink-3);font-size:12.5px;
+    margin-top:34px;padding-top:20px;border-top:1px solid var(--line);
+  }
+  .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);
+    border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:700;margin-right:6px;}
+
+  /* ---------- reader experience ---------- */
+  html{scroll-behavior:smooth;scroll-padding-top:76px;}
+  body{transition:background-color .25s ease,color .25s ease;}
+  ::selection{background:rgba(15,107,83,.18);}
+  .skip-link{
+    position:fixed;left:16px;top:10px;z-index:1000;transform:translateY(-160%);
+    background:var(--card);color:var(--ink);border:1px solid var(--line);
+    border-radius:9px;padding:8px 12px;font-weight:700;text-decoration:none;
+  }
+  .skip-link:focus{transform:translateY(0);}
+  .reading-progress{
+    position:fixed;inset:0 0 auto;z-index:900;height:3px;background:transparent;
+    pointer-events:none;
+  }
+  .reading-progress span{
+    display:block;width:100%;height:100%;transform:scaleX(0);transform-origin:left center;
+    background:linear-gradient(90deg,var(--gold),#50d1a5);
+    box-shadow:0 0 12px rgba(80,209,165,.42);will-change:transform;
+  }
+  header{position:relative;overflow:hidden;margin-bottom:0;padding:64px 20px 50px;}
+  header::before,header::after{
+    content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(1px);
+  }
+  header::before{
+    width:420px;height:420px;right:-160px;top:-260px;
+    background:radial-gradient(circle,rgba(255,255,255,.17),rgba(255,255,255,0) 68%);
+  }
+  header::after{
+    width:320px;height:320px;left:-180px;bottom:-230px;
+    background:radial-gradient(circle,rgba(80,209,165,.24),rgba(80,209,165,0) 70%);
+  }
+  header .inner{position:relative;z-index:1;}
+  header h1{font-size:clamp(30px,5vw,44px);max-width:760px;letter-spacing:-.025em;}
+  header .sub{max-width:680px;font-size:clamp(15px,2vw,17px);line-height:1.65;}
+  .kicker{display:flex;align-items:center;gap:10px;}
+  .kicker::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7;}
+
+  .reader-bar{
+    position:sticky;top:0;z-index:700;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:0 8px 24px rgba(18,33,46,.05);
+  }
+  .reader-bar__inner{
+    max-width:1080px;margin:0 auto;padding:9px 20px;display:grid;
+    grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;
+  }
+  .quick-nav{
+    display:flex;gap:4px;overflow-x:auto;overscroll-behavior-inline:contain;
+    scrollbar-width:none;padding:2px;
+  }
+  .quick-nav::-webkit-scrollbar{display:none;}
+  .quick-nav a{
+    flex:none;color:var(--ink-3);text-decoration:none;font-size:13px;font-weight:700;
+    line-height:1;padding:9px 11px;border-radius:999px;white-space:nowrap;
+    transition:background .2s ease,color .2s ease,transform .2s ease;
+  }
+  .quick-nav a:hover{background:var(--accent-soft);color:var(--accent);}
+  .quick-nav a.active{background:var(--accent);color:#fff;}
+  .reader-tools{display:flex;gap:6px;}
+  .print-button{padding:0 12px;}
+  .tool-button,.back-top{
+    appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+    min-width:38px;height:38px;border-radius:10px;display:inline-flex;align-items:center;
+    justify-content:center;font-family:inherit;font-size:14px;font-weight:700;line-height:1;cursor:pointer;
+    transition:transform .2s ease,border-color .2s ease,background .2s ease;
+  }
+  .tool-button:hover,.back-top:hover{transform:translateY(-1px);border-color:var(--accent);background:var(--accent-soft);}
+  .tool-button:focus-visible,.back-top:focus-visible,.quick-nav a:focus-visible,
+  .actions li:focus-visible,.table-scroll:focus-visible{
+    outline:3px solid color-mix(in srgb,var(--accent) 32%,transparent);outline-offset:2px;
+  }
+  .wrap{padding-top:30px;max-width:920px;}
+  .card,.tldr,.actions{scroll-margin-top:78px;}
+  .card{
+    position:relative;overflow:hidden;border-radius:18px;padding:30px 32px;margin-bottom:24px;
+    box-shadow:0 3px 14px rgba(18,33,46,.045);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card::before{
+    content:"";position:absolute;inset:0 0 auto;height:3px;
+    background:linear-gradient(90deg,var(--accent),var(--blue),transparent 78%);opacity:.78;
+  }
+  .card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--accent) 24%,var(--line));}
+  h2{font-size:clamp(20px,3vw,23px);line-height:1.45;}
+  h2 .num{width:34px;height:34px;border-radius:10px;box-shadow:0 7px 16px rgba(15,107,83,.18);}
+  h3{position:relative;padding-left:14px;margin-top:28px;font-size:17px;}
+  h3::before{content:"";position:absolute;left:0;top:.5em;width:4px;height:1em;border-radius:4px;background:var(--gold);}
+  .lead{font-size:15.5px;line-height:1.8;}
+  blockquote{border-left-width:4px;border-radius:0 12px 12px 0;padding:16px 20px;color:var(--quote-ink);}
+  .tldr{
+    background:var(--card);border-left:0;border-radius:18px;padding:26px 28px;
+    box-shadow:0 6px 22px rgba(18,33,46,.05);
+  }
+  .tldr h2{margin-bottom:16px;}
+  .tldr ol{list-style:none;counter-reset:summary;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0;margin:0;}
+  .tldr li{
+    counter-increment:summary;position:relative;margin:0;padding:13px 14px 13px 46px;
+    background:var(--surface-muted);border:1px solid var(--line);border-radius:12px;line-height:1.65;
+  }
+  .tldr li::before{
+    content:counter(summary,decimal-leading-zero);position:absolute;left:13px;top:14px;
+    color:var(--gold);font-family:inherit;font-size:11px;font-weight:800;line-height:1.6;letter-spacing:.06em;
+  }
+  .pillar,.stat,.pain{transition:transform .2s ease,border-color .2s ease;}
+  .pillar:hover,.stat:hover,.pain:hover{transform:translateY(-2px);border-color:var(--accent);}
+  .pillar{border-color:var(--blue-line);}
+  .stat{background:var(--card);padding:17px 12px;}
+  .pain{border-color:var(--gold-line);}
+  .pain .t{color:var(--gold-ink);}
+  .table-scroll{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:13px;}
+  .table-scroll table{min-width:620px;margin:0;border:0;}
+  .table-scroll th,.table-scroll td{border-width:0 1px 1px 0;}
+  .table-scroll tr:last-child td{border-bottom:0;}
+  .table-scroll th:last-child,.table-scroll td:last-child{border-right:0;}
+  th{background:var(--surface-muted);}
+  .actions{position:relative;overflow:hidden;background:var(--deep);color:var(--on-deep);border-radius:18px;padding:30px 32px;}
+  .actions::after{
+    content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-160px;top:-170px;
+    background:radial-gradient(circle,rgba(80,209,165,.2),rgba(80,209,165,0) 70%);pointer-events:none;
+  }
+  .checklist-hint{color:#aebdb9;font-size:13px;margin:8px 0 0;padding-left:45px;}
+  .actions li{padding:12px 10px 12px 38px;cursor:pointer;border-radius:8px;transition:background .2s ease,color .2s ease;}
+  .actions li:hover{background:rgba(255,255,255,.055);}
+  .actions li::before{
+    left:5px;top:15px;width:18px;height:18px;border:1.5px solid rgba(255,255,255,.45);
+    border-radius:6px;background:transparent;transition:background .2s ease,border-color .2s ease;
+  }
+  .actions li::after{
+    content:"";position:absolute;left:10px;top:19px;width:7px;height:4px;border:solid var(--deep);
+    border-width:0 0 2px 2px;transform:rotate(-45deg) scale(0);transition:transform .18s ease;
+  }
+  .actions li.done{color:#91a49f;text-decoration:line-through;text-decoration-thickness:1px;}
+  .actions li.done::before{background:var(--gold);border-color:var(--gold);}
+  .actions li.done::after{transform:rotate(-45deg) scale(1);}
+  .back-top{
+    position:fixed;right:22px;bottom:22px;z-index:650;width:44px;height:44px;border-radius:14px;
+    box-shadow:0 12px 30px rgba(18,33,46,.16);opacity:0;transform:translateY(10px);pointer-events:none;
+    will-change:transform,opacity;
+  }
+  .back-top.visible{opacity:1;transform:translateY(0);pointer-events:auto;}
+
+  [data-theme="dark"]{
+    color-scheme:dark;--ink:#edf5f2;--ink-2:#b8cbc5;--ink-3:#849b94;--line:#28423a;
+    --bg:#081410;--card:#10231d;--accent:#50d1a5;--accent-soft:#14392f;
+    --gold:#e0ad57;--gold-soft:#302718;--blue:#83bdeb;--blue-soft:#142d3c;
+    --surface-muted:#152922;--blue-line:#2b4c5d;--gold-line:#4d3e23;
+    --quote-ink:#bce8d9;--gold-ink:#e7bd73;--deep:#06100d;--on-deep:#edf5f2;
+    --shadow:0 18px 44px rgba(0,0,0,.28);
+  }
+  [data-theme="dark"] .reader-bar{box-shadow:0 8px 24px rgba(0,0,0,.24);}
+  [data-theme="dark"] .chip{background:rgba(255,255,255,.1);}
+  [data-theme="dark"] .tag{color:#7be0bd;}
+
+  @media (max-width:700px){
+    html{scroll-padding-top:70px;}
+    header{padding:48px 20px 38px;}
+    header h1{font-size:30px;}
+    .reader-bar__inner{padding:8px 12px;gap:8px;}
+    .quick-nav a{padding:9px 10px;font-size:12.5px;}
+    .reader-tools .print-button{display:none;}
+    .wrap{padding:22px 14px 68px;}
+    .tldr{padding:22px 18px;}
+    .tldr ol{grid-template-columns:1fr;}
+    .card{padding:24px 18px;border-radius:15px;margin-bottom:16px;}
+    h2{align-items:flex-start;gap:10px;}
+    h2 .num{width:31px;height:31px;border-radius:9px;}
+    .lead{padding-left:0;margin-top:10px;}
+    .stats{gap:9px;}
+    .stat{padding:14px 8px;}
+    .stat .v{font-size:19px;}
+    blockquote{margin-left:-2px;margin-right:0;padding:14px 15px;}
+    .actions{padding:25px 18px;}
+    .checklist-hint{padding-left:0;}
+    .back-top{right:14px;bottom:14px;}
+  }
+  @media (max-width:420px){
+    .meta{gap:6px;}.chip{padding:4px 10px;font-size:12px;}
+    .stats{grid-template-columns:1fr 1fr;}
+    .quick-nav{mask-image:linear-gradient(90deg,#000 88%,transparent);}
+  }
+  @media (hover:none){
+    .card:hover,.pillar:hover,.stat:hover,.pain:hover,.tool-button:hover,.back-top:hover{transform:none;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}
+  }
+  @media print{
+    :root,[data-theme="dark"]{
+      --ink:#111;--ink-2:#333;--ink-3:#555;--line:#ccc;--bg:#fff;--card:#fff;
+      --accent:#0f6b53;--accent-soft:#eef7f4;--gold:#8a611d;--gold-soft:#fff8ea;
+      --blue:#1d4e79;--blue-soft:#eef5fb;--surface-muted:#f3f5f6;
+      --quote-ink:#173f35;--gold-ink:#6d4c15;--deep:#fff;--on-deep:#111;
+    }
+    .reading-progress,.reader-bar,.back-top,.skip-link{display:none!important;}
+    body{background:#fff;color:#111;}
+    header{padding:28px 0;background:#fff;color:#111;border-bottom:2px solid #111;}
+    header::before,header::after{display:none;}
+    .wrap{max-width:none;padding:22px 0;}
+    .card,.tldr,.actions{box-shadow:none;break-inside:avoid;border:1px solid #ccc;background:#fff;color:#111;}
+    .actions h2{color:#111;}.checklist-hint{color:#555;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">跳到主要內容</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+
+<header>
+  <div class="inner">
+    <div class="kicker">Interview Note · 業務發展</div>
+    <h1>Judy 處長訪談：未來業務發展計畫</h1>
+    <p class="sub">從品牌魅力、AI 時代的差異化，到組織發展與心理素質的完整對談</p>
+    <div class="meta">
+      <span class="chip">2026 / 08 / 19</span>
+      <span class="chip">形式：訪談對談</span>
+      <span class="chip">主講：Judy 處長</span>
+      <span class="chip">約 33 分鐘</span>
+    </div>
+  </div>
+</header>
+
+<div class="reader-bar" aria-label="閱讀工具列">
+  <div class="reader-bar__inner">
+    <nav class="quick-nav" aria-label="文章段落導覽">
+      <a href="#overview">重點</a>
+      <a href="#brand">品牌魅力</a>
+      <a href="#creation">開創</a>
+      <a href="#ai">AI 時代</a>
+      <a href="#competence">競爭力</a>
+      <a href="#organization">組織發展</a>
+      <a href="#painpoints">主管痛點</a>
+      <a href="#resilience">心理素質</a>
+      <a href="#actions">行動清單</a>
+    </nav>
+    <div class="reader-tools">
+      <button class="tool-button theme-button" type="button" aria-label="切換深色模式" title="切換深色模式">☾</button>
+      <button class="tool-button print-button" type="button" aria-label="列印訪談筆記" title="列印訪談筆記">列印</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap" id="main-content" tabindex="-1">
+
+  <!-- TL;DR -->
+  <div class="tldr" id="overview" data-section>
+    <h2>重點速覽</h2>
+    <ol>
+      <li><b>做自己就是品牌魅力。</b>17,000 名員工可以有 30,000 種樣子、30,000 種魅力，差異就是資產。</li>
+      <li><b>開創的人要跟開創的人在一起。</b>業務能量來自前線互相激發，不是總部坐在辦公室想出來的。</li>
+      <li><b>AI 帶來效率，也帶來同質化。</b>競爭優勢來自差異，不是來自相同；Judy 認為，以人為核心的服務仍具優勢。</li>
+      <li><b>三個競爭力關鍵：</b>核心技術（T 字型專業）、資源的運用與調度、學會看市場。</li>
+      <li><b>組織發展 ≠ 增員。</b>增員是兩點一線，組織是立體的；留才與主管成長比單純增員更關鍵。</li>
+      <li><b>心理素質要夠強壯。</b>勇氣來自重複練習——Judy 透過飛行傘、攀岩、高空跳躍與游泳，訓練自己面對壓力。</li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <div class="card" id="brand" data-section>
+    <h2><span class="num">1</span>品牌魅力：做自己，就是最大的差異</h2>
+    <p class="lead">在這個年代要做自己，就是把自己的優勢、特質與美好的一面呈現出來，甚至把還沒被開發的潛力，透過創意、練習與團隊互助激發出來。</p>
+
+    <blockquote>
+      <p>我們 17,000 個員工裡面，有可能有 30,000 種樣子、30,000 種魅力。</p>
+      <cite>— Judy 處長</cite>
+    </blockquote>
+
+    <h3>富邦人壽的位置</h3>
+    <div class="stats">
+      <div class="stat"><div class="v">約 34 年</div><div class="l">公司成立年資</div></div>
+      <div class="stat"><div class="v">17,000</div><div class="l">員工人數</div></div>
+      <div class="stat"><div class="v">≈ 國泰一半</div><div class="l">規模對比</div></div>
+      <div class="stat"><div class="v">30,000</div><div class="l">種可能的魅力</div></div>
+    </div>
+    <p>成立約 34 年，規模已接近同業龍頭的一半，這件事本身值得團隊為自己鼓掌——同時也要回頭思考：支撐公司持續發展的動能從哪裡來？</p>
+  </div>
+
+  <!-- 2 -->
+  <div class="card" id="creation" data-section>
+    <h2><span class="num">2</span>開創的本質：靠激發，不靠總部</h2>
+    <p class="lead">大家來到前線，是為了開創事業；而開創的人，要和同樣願意開創的人在一起。</p>
+
+    <h3>為什麼前線網絡回應更快</h3>
+    <p>今天碰到一位開超跑的客戶，你要如何了解他的世界、找到能打動他的切入點？</p>
+    <div class="table-scroll" role="region" aria-label="前線與總部回應速度比較表" tabindex="0">
+    <table>
+      <tr><th>把需求丟給</th><th>會發生什麼</th><th>回應速度</th></tr>
+      <tr><td>總部辦公室</td><td>負責同仁未必熟悉超跑，得先找人研究</td><td>可能一個月後才有答案</td></tr>
+      <tr><td>自己的群組（前線）</td><td>可能馬上有人回應：「你去找 momo。」</td><td>當下就找到線索</td></tr>
+    </table>
+    </div>
+    <blockquote>
+      <p>你的資料庫是 17,000 個人，總部只有 100 個，當然會有差。</p>
+    </blockquote>
+
+    <h3>為什麼要做組織？</h3>
+    <p>提高團隊生產力 → 提升管理效率 → 擴大成果 → <b>個人的影響力也跟著變大</b>。從商業、管理，甚至個人創業的角度來看，組織發展都是一條重要的路。</p>
+    <p>所以公司非常鼓勵：<b>由前線的開創者自己管理、發展組織</b>，讓彼此的開創能量被激發出來。</p>
+  </div>
+
+  <!-- 3 -->
+  <div class="card" id="ai" data-section>
+    <h2><span class="num">3</span>AI 時代：效率是紅利，同質化是風險</h2>
+
+    <p>AI 確實帶來效率與便利——Judy 早上也會詢問 AI「保險公司的 ROE 平均多少」，省下過去翻閱紙本年報、向公司索取資料的時間。但使用時仍有必須留意的地方。</p>
+
+    <blockquote>
+      <p>當 AI 開始大量提供效率的時候，就代表差異化的減少。<br>
+      <b>競爭優勢來自於差異，而不是來自於相同。</b></p>
+    </blockquote>
+
+    <p>當大家都用 AI 製作海報與簡報，成品很容易變得相似。因此，AI 更適合用來<b>幫助自己理解要做的事情</b>，而不是取代個人的表達與特色。</p>
+
+    <h3>為什麼保險不會被取代</h3>
+    <ul>
+      <li>保險服務<b>以人出發</b>，人的溫度沒有辦法被 AI 取代。</li>
+      <li>AI 雖然節省時間，但它提供的答案仍需要查證；實務上未必有時間逐一檢驗。</li>
+      <li>連身為業務主管的自己，面對家裡兩個孩子（高二、國三）的保障需求時，也希望有業務員來為她配對——「我真的很想買，但我真的很懶得看，有沒有人來告訴我？」</li>
+    </ul>
+
+    <blockquote>
+      <p>以人為核心的產業其實都在上漲。王品的股價比我們高，現在 200 多塊；一大堆 IC 周邊產業，除了那幾個超級明星，連聯電都還沒到 200 多塊。</p>
+    </blockquote>
+    <p>Judy 認為，以人為核心的服務仍具優勢——<b>至於優勢能放大到什麼程度，取決於我們怎麼做。</b></p>
+  </div>
+
+  <!-- 4 -->
+  <div class="card" id="competence" data-section>
+    <h2><span class="num">4</span>三個競爭力關鍵</h2>
+    <p class="lead">不管是跟 AI 競爭、跟券商銀行競爭，還是跟同業競爭，不外乎這三件事。</p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="p-n">KEY 01</div>
+        <div class="p-t">核心技術</div>
+        <div class="p-d">T 字型專業：先有一根強大的專業柱子，再向外橫向擴增。</div>
+      </div>
+      <div class="pillar">
+        <div class="p-n">KEY 02</div>
+        <div class="p-t">資源的運用與調度</div>
+        <div class="p-d">Leverage 周邊資源——公司專案、主管、課程，順勢而為。</div>
+      </div>
+      <div class="pillar">
+        <div class="p-n">KEY 03</div>
+        <div class="p-t">學會看市場</div>
+        <div class="p-d">恐慌的時候更要看市場，數字會告訴你機會有多大。</div>
+      </div>
+    </div>
+
+    <h3>KEY 01 ｜核心技術：T 字型專業</h3>
+    <p>Judy 用臉部的 T 字部位作比喻：T 字先要有一根扎實的直柱，也就是<b>以一項非常強的專業作為出發點</b>：</p>
+    <ul>
+      <li>如果能以保險作為核心專業，那是最理想的選擇。</li>
+      <li>不是保險本科出身，就用你的本業——Judy 自己以法律為根基；醫護人員就以醫療為出發。</li>
+      <li>「講那一塊，沒有人講得比你好。」</li>
+    </ul>
+    <p>而 T 的橫向能力也要不斷擴增。<b>只靠儲蓄險與定存利率比較的時代已經過去</b>，今天面對的競爭選項還包括債券與台股。</p>
+    <blockquote>
+      <p>如果你不懂台股、匯率、債券、不動產與繼承，又怎麼有能力提出高額、佣金較高，而且保障內容更好的保障型商品？答案是不可能。</p>
+    </blockquote>
+
+    <h3>不要只靠關係</h3>
+    <p>如果專業都沒有，你就只能靠關係——而在這個年代，<b>關係是最不可靠的</b>。關係好的時候很好，翻臉的時候就翻臉。</p>
+    <p><b>案例：</b>一家服務中小企業的中小型銀行，在客戶最困難的時候沒有抽銀根，一路扶持四、五十年。等到在美國長大的二代接班後，上一代建立的關係無法左右新一代的決策；不只財富管理業務被轉移，連根本的企金、授信業務也被移開。</p>
+
+    <h3>讓專業走進生活，再透過理解扎得更深</h3>
+    <p>保險的核心就是「生命」與「生活」。如果你的業務員知道客戶兒子的狀況、知道客戶的婚姻狀況、知道大概的財富狀況，客戶會黏著你很久，甚至你離開公司他都想跟著走。</p>
+    <blockquote>
+      <p>我兒子跌倒要打 PRP 的時候，業務員有來看過他……他給我小朋友的感覺是完全不一樣的。我相信 20 年後他長大了，還是會想起她。</p>
+    </blockquote>
+    <p>順序是：<b>把專業帶進客戶的生活，再透過對生活的理解，讓專業服務扎得更深。</b>技術致勝、專業致勝——但每個人的專業與技術是什麼，要依自己的強項而定。以 Judy 為例，身為處長，就必須了解保險市場、競爭環境與保險公司的經營；同時也要持續訓練軟實力，例如與團隊建立更貼近的對話。</p>
+
+    <h3>KEY 02 ｜資源的運用與調度（Leverage）</h3>
+    <p>發展組織的過程中，業績要顧、人也要顧——但這兩件事不需要完全自己做。</p>
+    <ul>
+      <li><b>跟上公司的節奏。</b>公司在特定期間推出的專案，往往會形成獎勵聚焦：總部、區部、營管與處經理的獎勵匯集在同一個節點。順勢而為，除了佣金，也有機會取得額外獎金；逆勢而為，可能只賺得到佣金。額外獎金對整體收入與經營穩定性很重要。</li>
+      <li><b>善用處經理與培訓資源。</b>處經理是重要的關鍵人物，但不可能一對一替 50 位同仁上課；更有效的做法，是協助同仁參加公司的課程，並安排內、外部講師。</li>
+      <li><b>把每一場早會用好。</b>不一定每次都能全程專注，但至少要帶走一兩個可用的重點，例如當天的業務重點、需要調整的事項，或補充的專業技巧。Judy 開會時也會提醒自己：「至少要帶一兩個東西離開。」</li>
+      <li><b>沒收穫時，要講出來、不要跑掉。</b>總部的課就向總部反應，區部的課就向區部反應，處經理的課就直接拿著奶茶過去說「老闆，你今天找的人真的有點差」。</li>
+    </ul>
+    <blockquote>
+      <p>跑掉是一般人的做法，我們要做卓越的富邦人壽，千萬不可以。</p>
+    </blockquote>
+    <p><b>回饋要具體。</b>不要只是來哭「這個很爛」，那我不知道問題在哪裡。要能具體到「這個講師的案例已經過時了」、「100 分鐘裡面有 80 分鐘在推銷自己的課」——這樣總部才知道以後不要再請誰。（也提醒：課程評分不要全部都給 100 分，該給的分數要誠實給。）</p>
+    <blockquote>
+      <p>資源的運用，絕對不要等別人。你必須主動——主動拜訪、主動爭取資源、主動提出想上的課，也主動說出你期待的樣子。</p>
+    </blockquote>
+
+    <h3>KEY 03 ｜學會看市場</h3>
+    <p>當你覺得很困難、特別是恐慌的時候，就看看這個市場。</p>
+    <div class="stats">
+      <div class="stat"><div class="v">2,300 萬</div><div class="l">台灣總人口</div></div>
+      <div class="stat"><div class="v">約 900 萬</div><div class="l">講者概估的可開發市場</div></div>
+      <div class="stat"><div class="v">近 10 兆</div><div class="l">市場超額儲蓄</div></div>
+      <div class="stat"><div class="v">持續累積</div><div class="l">講者用來說明市場仍在成長</div></div>
+    </div>
+    <p>Judy 從 2,300 萬人口出發，扣除不適合的族群，再以較保守的方式估算，認為市場上仍有約 900 萬人的開發空間。這是她用來鼓勵團隊看待市場的概估：<b>這 900 萬人裡，你可以爭取幾位？</b></p>
+    <p>而市場上的超額儲蓄將近 10 兆，這筆錢每年都在滾、而且還會長大——這個數字比富邦人壽本身還要大。</p>
+    <blockquote>
+      <p>有錢、有人，你對這個市場能不進去嗎？為什麼要恐慌？今天的問題只在於我們要找到方法、把技術提升。</p>
+    </blockquote>
+  </div>
+
+  <!-- 5 -->
+  <div class="card" id="organization" data-section>
+    <h2><span class="num">5</span>組織發展 ≠ 增員：從一條線到立體</h2>
+    <p class="lead">少子化已經成為國安危機，增員人數下降也成為富邦下一個重要的危機——但正因如此，現在要逆風而上。</p>
+
+    <div class="table-scroll" role="region" aria-label="增員與組織發展比較表" tabindex="0">
+    <table>
+      <tr><th>視角</th><th>幾何比喻</th><th>意涵</th></tr>
+      <tr><td>增員</td><td>兩個點、中間一條線</td><td>像單一軸線，是線性的連結</td></tr>
+      <tr><td>組織發展</td><td>持續連結第三、第四個點，並向上延伸</td><td>像 X、Y、Z 軸，是多點、多層次的立體網絡</td></tr>
+    </table>
+    </div>
+
+    <p>當人口越來越少，公司要做兩件事：<b>把人留住並協助成長</b>，同時<b>提升人才的「質」</b>。平均產能若能從兩、三萬推進到 4 萬以上，團隊的整體表現就會不同。</p>
+
+    <h3>增員只是第一步</h3>
+    <p>人進來之後，還有報聘、定著、產出，以及晉升與<b>主管成長</b>。</p>
+    <blockquote>
+      <p>不要只是看新人，你自己的產能是不是也要提升？跟著一個苦哈哈的老闆，我也不想跟啊。</p>
+    </blockquote>
+    <p>期待所有處經理都有機會成為總監，總監也有機會往區部長發展——<b>讓成長與激發的動力存在於每一個階層</b>，組織文化才會持續進步。</p>
+
+    <h3>比增員更嚴肅的事：為什麼人會離開</h3>
+    <p>如果我們很努力增了 100 個人，但最後走了 110 個——那多出來的 10 個是哪裡來的？</p>
+    <p>一種極端情況是：<b>只為達成 KPI、湊足人數，招募與帶領失去秩序</b>。新人加入後，團隊彼此不信任、每天爭吵，最後離開的未必是新人，<b>反而可能是業務主管</b>。Judy 也觀察到，現在有不少主管不想再擔任主管。</p>
+    <p>富邦人壽比其他保險公司更好的地方，在於<b>溝通對話與包容透明的程度</b>——這些問題是可以一起面對的。</p>
+  </div>
+
+  <!-- 6 -->
+  <div class="card" id="painpoints" data-section>
+    <h2><span class="num">6</span>業務主管的三大痛點</h2>
+    <div class="pains">
+      <div class="pain"><div class="t">① 時間不夠用</div><div class="d">永遠覺得時間被切碎、不夠分配。</div></div>
+      <div class="pain"><div class="t">② 案件管理快爆炸</div><div class="d">300 位客戶、25 件在手案件，還要管理部屬的 30 件案件，加上離職案件的接管。</div></div>
+      <div class="pain"><div class="t">③ 帶人與情緒耗損</div><div class="d">帶領團隊需要處理情緒與關係，也難免有疲累的時候。</div></div>
+    </div>
+    <blockquote>
+      <p>這三件事情，你的事情就是我的事情，我們應該要積極面對。</p>
+    </blockquote>
+  </div>
+
+  <!-- 7 -->
+  <div class="card" id="resilience" data-section>
+    <h2><span class="num">7</span>心理素質：勇氣是重複練習出來的</h2>
+    <p class="lead">做一個業務，最基本的就是心理素質要夠強壯。</p>
+
+    <h3>Judy 的親身經歷</h3>
+    <ul>
+      <li><b>從法遵走向業務。</b>40 歲開始就一直向老闆申請輪調，想脫離法遵。輪調不成沒關係——就提一個「成立業務部門」的提案送上去；這次失敗，再提另一個業務部門的提案送上去。終於等到機會。</li>
+      <li><b>飛行傘（鹿野）。</b>得知將轉任業務工作後，她到鹿野體驗飛行傘。有懼高症的她，站在高台上全身發抖，連教練都說可以放棄——但飛出去之後才知道，<b>原來世界這麼寬廣</b>。</li>
+      <li><b>攀岩 15 公尺。</b>大太陽下的露天岩壁，還被選了一條很困難的路徑（要先爬出來、再爬回去）。</li>
+      <li><b>高空跳躍 20 公尺。</b>先挑戰 5 公尺的自由落體設施，之後再挑戰 20 公尺高空跳躍。</li>
+      <li><b>每天游泳。</b>休假時早上五點去游、晚上陪兒子回來九點半再去游半小時。</li>
+    </ul>
+
+    <blockquote>
+      <p>當身體承受壓力的能力提升，也會帶來一種很不可思議的、面對壓力的感覺。</p>
+    </blockquote>
+
+    <h3>三個可以直接帶走的心法</h3>
+    <ul>
+      <li><b>失敗要找出「為什麼」。</b>第一通陌生開發電話被掛斷沒關係，可以再來一次——但重點是：你知道為什麼失敗嗎？要把原因找出來。</li>
+      <li><b>陪伴很重要。</b>兩次高空跳躍挑戰都有兒子陪她上去。第一次是為了「引爆自己」；再次挑戰時，她更體會到陪伴本身就是關鍵。</li>
+      <li><b>允許自己尖叫。</b>站上 20 公尺高台時，前面兩個 8 歲、12 歲的小孩都沒尖叫，她仍先問教練：「我可以尖叫嗎？」整個園區除了獅子、老虎的叫聲，就是她的叫聲。<b>接納自己的反應，才有可能真正投入並享受挑戰。</b></li>
+    </ul>
+  </div>
+
+  <!-- Actions -->
+  <div class="actions" id="actions" data-section>
+    <h2><span class="num">✓</span>可以立刻做的事</h2>
+    <p class="checklist-hint">點一下即可勾選，進度會保留在這台裝置上。</p>
+    <ul class="action-checklist">
+      <li>寫下自己的 <b>T 字</b>：那一根柱子（最強專業）是什麼？橫向要補的是台股、匯率、債券、不動產，還是繼承？</li>
+      <li>盤點目前有多少客戶是靠「關係」維繫、多少是靠「專業」維繫——並為前者補上專業。</li>
+      <li>對照公司近期專案的獎勵聚焦點，確認自己的動作是<b>順勢</b>還是逆勢。</li>
+      <li>每場早會強迫自己帶走 1–2 個可用的東西；沒有的話，具體地把回饋反映上去。</li>
+      <li>主動向處經理／區部提出自己要上的課，不要等安排。</li>
+      <li>以講者概估的 900 萬人市場為思考基礎，設定自己這一季要爭取的具體人數。</li>
+      <li>檢視團隊近一年的離職原因——是「湊人數」帶來的，還是別的？</li>
+      <li>為自己設定一個「心理素質訓練」：體能、挑戰，或任何會讓你發抖但做得到的事。</li>
+    </ul>
+  </div>
+
+  <footer>
+    <span class="tag">訪談筆記</span>
+    整理自 2026/08/19 Judy 處長訪談逐字稿 · 內容依語意重組，非逐字引用
+  </footer>
+
+</main>
+
+<button class="back-top" type="button" aria-label="回到頁面頂端" title="回到頁面頂端">↑</button>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const storage = {
+    get(key){ try { return localStorage.getItem(key); } catch (_) { return null; } },
+    set(key,value){ try { localStorage.setItem(key,value); } catch (_) {} }
+  };
+
+  const themeButton = document.querySelector('.theme-button');
+  const savedTheme = storage.get('judy-note-theme');
+  const initialTheme = savedTheme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const applyTheme = (theme) => {
+    root.dataset.theme = theme;
+    const isDark = theme === 'dark';
+    themeButton.textContent = isDark ? '☀' : '☾';
+    themeButton.setAttribute('aria-label', isDark ? '切換淺色模式' : '切換深色模式');
+    themeButton.title = isDark ? '切換淺色模式' : '切換深色模式';
+  };
+  applyTheme(initialTheme);
+  themeButton.addEventListener('click', () => {
+    const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(nextTheme);
+    storage.set('judy-note-theme', nextTheme);
+  });
+
+  document.querySelector('.print-button').addEventListener('click', () => window.print());
+
+  const progressBar = document.querySelector('.reading-progress span');
+  const backTop = document.querySelector('.back-top');
+  let ticking = false;
+  let maxScroll = 1;
+  let backTopVisible = false;
+  const updateScrollUI = () => {
+    const progress = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+    progressBar.style.transform = 'scaleX(' + progress + ')';
+    const shouldShowBackTop = window.scrollY > 520;
+    if (shouldShowBackTop !== backTopVisible) {
+      backTopVisible = shouldShowBackTop;
+      backTop.classList.toggle('visible', shouldShowBackTop);
+    }
+    ticking = false;
+  };
+  const refreshScrollMetrics = () => {
+    maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    updateScrollUI();
+  };
+  window.addEventListener('scroll', () => {
+    if (!ticking) { requestAnimationFrame(updateScrollUI); ticking = true; }
+  }, {passive:true});
+  window.addEventListener('resize', refreshScrollMetrics, {passive:true});
+  refreshScrollMetrics();
+  backTop.addEventListener('click', () => window.scrollTo({top:0,behavior:reducedMotion ? 'auto' : 'smooth'}));
+
+  const navLinks = [...document.querySelectorAll('.quick-nav a')];
+  const quickNav = document.querySelector('.quick-nav');
+  let activeSectionId = '';
+  const setActive = (id) => {
+    if (!id || id === activeSectionId) return;
+    activeSectionId = id;
+    navLinks.forEach(link => {
+      const active = link.getAttribute('href') === '#' + id;
+      link.classList.toggle('active', active);
+      if (active) {
+        link.setAttribute('aria-current', 'location');
+        const navRect = quickNav.getBoundingClientRect();
+        const linkRect = link.getBoundingClientRect();
+        const targetLeft = quickNav.scrollLeft + linkRect.left - navRect.left - (navRect.width - linkRect.width) / 2;
+        quickNav.scrollLeft = Math.max(0, targetLeft);
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  };
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries.filter(entry => entry.isIntersecting)
+        .sort((a,b) => a.boundingClientRect.top - b.boundingClientRect.top);
+      if (visible[0]) setActive(visible[0].target.id);
+    }, {rootMargin:'-18% 0px -68% 0px',threshold:0});
+    document.querySelectorAll('[data-section]').forEach(section => observer.observe(section));
+  }
+
+  const checklistItems = [...document.querySelectorAll('.action-checklist li')];
+  let savedChecks = [];
+  try { savedChecks = JSON.parse(storage.get('judy-note-checklist') || '[]'); } catch (_) {}
+  const saveChecks = () => storage.set('judy-note-checklist', JSON.stringify(checklistItems.map(item => item.classList.contains('done'))));
+  const toggleCheck = (item) => {
+    item.classList.toggle('done');
+    item.setAttribute('aria-checked', String(item.classList.contains('done')));
+    saveChecks();
+  };
+  checklistItems.forEach((item,index) => {
+    const done = savedChecks[index] === true;
+    item.classList.toggle('done', done);
+    item.setAttribute('role','checkbox');
+    item.setAttribute('tabindex','0');
+    item.setAttribute('aria-checked', String(done));
+    item.addEventListener('click', () => toggleCheck(item));
+    item.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        toggleCheck(item);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
